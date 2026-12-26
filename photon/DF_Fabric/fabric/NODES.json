@@ -1,0 +1,51 @@
+{
+ "df_release": "DF-PA21.2-1.0.0",
+ "nodes": [
+  {
+   "container": "DF_Small",
+   "manifest_sha256": "7785d6f32c9f5f518ce3a002e00954d4f8e4e60bf2aa2fb95f6af54d14412494",
+   "node_id": "N_SMALL",
+   "payload_tree_sha256": "1cf22c38121bcd3b6d56944426ca137129a0f7bfeac5803d38a1bd2b087adc3a",
+   "relative_path": "../DF_Small",
+   "source_zip_sha256": "3fd95ec274d475d759d60832b413fbff9e3a8db5003da7e34a3c37d5b3b79fab",
+   "sums_sha256": "105882c75e0c83c381ec05c734710f508f36e5239ac1fce2d9fe8b98265947a2",
+   "vm_package_dir": "BOTTLE_ROCKET~22cff1",
+   "zip_sha256": "d64085ac90f44b24196b0d0ed1b2859bb974723f8644a7258d1347550b9a5e07"
+  },
+  {
+   "container": "DF_Medium",
+   "manifest_sha256": "4349c57a2a5dbe7e2e02c10155f422fee230348e208d74db0380046fb94965d4",
+   "node_id": "N_MEDIUM",
+   "payload_tree_sha256": "9b8a85969c78b82fff01d9f7363a8ae0ef5d5056d3350db902fe1a5804c836e9",
+   "relative_path": "../DF_Medium",
+   "source_zip_sha256": "fcc7ec8e027d187fa00ab7bc7bb9e69a98f35c362931bc6a6b636541ce9f9c1a",
+   "sums_sha256": "99f744d90c08f8b283eaae186b830f7749d52f3c2818b6ae73106029cdd8e6f5",
+   "vm_package_dir": "BOTTLE_ROCKET~f99d29",
+   "zip_sha256": "7c57c6ce49f7ff4c492cc53c3177778d04adfa96f3a96525c57c3c9f4ef2cda4"
+  },
+  {
+   "container": "DF_Large",
+   "manifest_sha256": "fcdf0ecaf37158e2606befef80ed0f4ab829c9a42e4450a455209d14a4ca2fd1",
+   "node_id": "N_LARGE",
+   "payload_tree_sha256": "962f1e0e934783421453772261257e80b4668f928bdb9e6a2718ce2c020782d5",
+   "relative_path": "../DF_Large",
+   "source_zip_sha256": "94b612d849d9990906e8090ae6576cf187a2154349acd2c44a821b43a4da7574",
+   "sums_sha256": "199bf6a66a26da2d76d3c2b2bfc3f890e624e00fb0d6226dbd7706619c7b7796",
+   "vm_package_dir": "BOTTLE_ROCKET_4.7.0_COLUMNED_LCTL_VIRTUAL_DEVICE_IO_SERVICE_ARCHITECTURE_61K",
+   "zip_sha256": "7acac542729a118c58e02ad85918391a02d50f09aec04a1c07a9aa2e401e1ab9"
+  },
+  {
+   "container": "DF_Xtra_Large",
+   "manifest_sha256": "59f9a09fd2817346754fc241c955147b9dbee3e71590a98d2984335749830fd3",
+   "node_id": "N_XLARGE",
+   "payload_tree_sha256": "0d94a14e9b2d14c46f324d0ad22f6b559542ec52b667d319cbe940171d0aad8e",
+   "relative_path": "../DF_Xtra_Large",
+   "source_zip_sha256": "cea7cb3704c24e89cc95470b721faaf38aa54ac597530a50e5a9ee0700e8d4ca",
+   "sums_sha256": "eff3fbcbe067ac4c2b7fbf74e89b1a1225f870f928767e4e36105f06858a1e25",
+   "vm_package_dir": "QUORUM_LCTL_MSSL_2.1.0",
+   "zip_sha256": "c0432c148083baf01cc8dbf159a5f742cf1f9b9d4780f89db5a0a8870fec9a83"
+  }
+ ],
+ "rule": "DF_Fabric locates each node container beside itself (or under --nodes-root / DF_<NODE>_ROOT) and compares the container's SHA256SUMS.txt digest with the value pinned here; a mismatch is a FAIL, an absent container is SKIPPED with its name",
+ "schema": "DF/NODES/1"
+}

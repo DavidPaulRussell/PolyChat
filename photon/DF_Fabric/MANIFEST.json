@@ -1,0 +1,748 @@
+{
+ "assembled_at_utc": "2026-11-22T00:00:00.000000Z",
+ "capability_ledger_distribution": {
+  "BLOCKED": 2,
+  "BLOCKED_EXTERNAL_AUTHORITY": 1,
+  "OPERATIONAL": 12,
+  "SPECIFIED": 2,
+  "VERIFIED": 1
+ },
+ "core_version": "1.6.0-rc1",
+ "df_release": "DF-PA21.2-1.0.0",
+ "embedded_payload": null,
+ "entry_points": {
+  "BUILD": "./BUILD (BUILD.cmd)",
+  "RUN": "./RUN [bundle.pal] [--profile ...] (RUN.cmd)",
+  "VERIFY": "./VERIFY [--full] (VERIFY.cmd)"
+ },
+ "file_count": 128,
+ "files": [
+  {
+   "path": "BUILD",
+   "bytes": 299,
+   "sha256": "a49c1afef8d435b6d9f42b80c0b6a747ed1af6298a9827430d0fa53aa782d876"
+  },
+  {
+   "path": "BUILD.cmd",
+   "bytes": 223,
+   "sha256": "4d510e7c0ed6ebf76e9d3e37615a3ab8de3f37276d1647de03311361ac1df836"
+  },
+  {
+   "path": "DF_INDEX.md",
+   "bytes": 5283,
+   "sha256": "a795647cb1895ec0d4b382f9825920b95f320ebe2367f4dd1e6ee971c8654afa"
+  },
+  {
+   "path": "LICENSE",
+   "bytes": 367,
+   "sha256": "b85411db15d3305c009498fa47817c0e37cbc7823fd608c03f20d832cb5a7531"
+  },
+  {
+   "path": "README_START_HERE.md",
+   "bytes": 6497,
+   "sha256": "bc9400549e375352c4aace9a6f1e60f2be29add5dc693a0cba8265ee4c26a6ac"
+  },
+  {
+   "path": "REQUIREMENTS.txt",
+   "bytes": 527,
+   "sha256": "d4dc7451c405c90c2428b50767a6a3c8bb37988ed56596bf8e481e6180d2d422"
+  },
+  {
+   "path": "RUN",
+   "bytes": 350,
+   "sha256": "6b81c19e00f6be84272c2883091c7dfa2765961c8748eeca4cac85a8af0e54ac"
+  },
+  {
+   "path": "RUN.cmd",
+   "bytes": 274,
+   "sha256": "4315a6877fd877dad30bb83602e0533a4721c1fa97cd0c21590b4ed7cba6a753"
+  },
+  {
+   "path": "VERIFY",
+   "bytes": 366,
+   "sha256": "448e74cb509d9b4f3fcfab326cba77d718b6d8220d73fb7fef31482159eb39a4"
+  },
+  {
+   "path": "VERIFY.cmd",
+   "bytes": 290,
+   "sha256": "90c819f99b1033818869382cbcd02a01f401fb98e92e33e1618b8167a8522271"
+  },
+  {
+   "path": "adapter/dfabric/README.md",
+   "bytes": 637,
+   "sha256": "86f97e09c5b4752d3c83382b77f4156c14a5b604692a7db4bf90be5485c3e34d"
+  },
+  {
+   "path": "adapter/dfabric/__init__.py",
+   "bytes": 4029,
+   "sha256": "052677a8bbab6a6f74214d6d0010dfba5b33e5010122224f3e33dd538c672934"
+  },
+  {
+   "path": "adapter/dfabric/cli.py",
+   "bytes": 16184,
+   "sha256": "db9f79a2aa96d9b290473d9d3b56e9a9fe40af7517a8e69aff4ec284eed4b235"
+  },
+  {
+   "path": "adapter/dfabric/fabric_runtime.py",
+   "bytes": 23193,
+   "sha256": "eb33c334eb8337737d4810c09d36862b49f1b85b57e3eda230afa15e3ac323b3"
+  },
+  {
+   "path": "adapter/dfabric/gates.py",
+   "bytes": 48901,
+   "sha256": "57c074be70e8e625c3aa52f5a1bea9a40b602197712a045566708e48263ed167"
+  },
+  {
+   "path": "adapter/dfabric/manifest.py",
+   "bytes": 7867,
+   "sha256": "4e6ca6a7f04466cd7417f83f476efe48b47debee98facfb2d1336071e5ff56c2"
+  },
+  {
+   "path": "adapter/dfabric/nodes.py",
+   "bytes": 43573,
+   "sha256": "3403ed5ab0c10132fb51b6b8a87cf92bf260f80b96803ddbec25775d1b23f229"
+  },
+  {
+   "path": "adapter/dfabric/schemas.py",
+   "bytes": 13151,
+   "sha256": "73174d46f4eb95451c75cf9b58277099374259f9c0fa0aec060f46226315c8d0"
+  },
+  {
+   "path": "adapter/dfabric/witness.py",
+   "bytes": 14347,
+   "sha256": "84e56f7feaea9b51a3720c47193e5634018158be340478a890b5cd9da1589e7c"
+  },
+  {
+   "path": "authority/DF_SOURCE_AUTHORITY.json",
+   "bytes": 23569,
+   "sha256": "38d790f62fc87fbd2c19b9411500da6f8649390cc534cf53a6ee8fc90275a421"
+  },
+  {
+   "path": "conformance/DF_GATE_RESULTS.json",
+   "bytes": 21181,
+   "sha256": "60dc437605553a510e2442b1705b835d0a84813645b784d212214dcdec9b4c18"
+  },
+  {
+   "path": "conformance/README.md",
+   "bytes": 517,
+   "sha256": "eee60eb1cf9de35838b18c4c5ba5c005c6307034d03f9cbb852b4ea04eb1e595"
+  },
+  {
+   "path": "conformance/logs/fabric_run_01_bell_pair.pal.json",
+   "bytes": 16493,
+   "sha256": "97c82d821825f059ab211b4090e365ccbcc3b2a238aa885b3f2cf5af142ca5f1"
+  },
+  {
+   "path": "conformance/logs/fabric_run_02_ghz3.pal.json",
+   "bytes": 16465,
+   "sha256": "184092e6117bbe40cc7b240cce054f04a69becee8410c33fc24e85b9fcd7c5f2"
+  },
+  {
+   "path": "conformance/logs/fabric_run_03_two_lane_parallel.pal.json",
+   "bytes": 16481,
+   "sha256": "e3ad7ff4909063ce2d5442ebfa77f636161534cb12163acd067e2f63d065a3d0"
+  },
+  {
+   "path": "conformance/logs/fabric_run_04_distributed_teleport.pal.json",
+   "bytes": 16505,
+   "sha256": "54ea1f2fe3e4b859d53fa84d8cff2d1e069f67a3c473acde3f94572674197ca9"
+  },
+  {
+   "path": "conformance/logs/fabric_run_05_measurement_feedback.pal.json",
+   "bytes": 16482,
+   "sha256": "3d7cf85179cc526ae7f6a9003cb8bfc045f473ec3de63fec9f1cde060dfb07d6"
+  },
+  {
+   "path": "conformance/logs/fabric_run_06_noise_density.pal.json",
+   "bytes": 16447,
+   "sha256": "ba9045c4334de1d24a29d9f0e7ca4056c720ba620582b8911ba2f87c46f97185"
+  },
+  {
+   "path": "conformance/logs/fabric_run_FABRIC.pal.json",
+   "bytes": 16472,
+   "sha256": "ce25cf68d46f778f74a0fa5d49c0098e42d0bb692c02b93c2e0dd6d5f1da2244"
+  },
+  {
+   "path": "conformance/logs/fabric_run_df_long_chain_240.pal.json",
+   "bytes": 20190,
+   "sha256": "73ac8c2d13d0b8e14839611e2f84af2e277cbe667cc7ad1a6883759ff79bffa9"
+  },
+  {
+   "path": "conformance/logs/pacore_selfcheck.log",
+   "bytes": 1713,
+   "sha256": "82b7ea0c40cf2e1daaf82bdf660091d1e7227f828cd520fb8229bdd6814e34cf"
+  },
+  {
+   "path": "core/PACORE_DIGEST.json",
+   "bytes": 454,
+   "sha256": "c86e858cf40b3642c4775235626da05e0f243ac4196b4815b87c6e1cc8a71f17"
+  },
+  {
+   "path": "core/README.md",
+   "bytes": 586,
+   "sha256": "9e1d5da66e3edf2d20b42291b0f7887955f16f79411cb96b784e0f09f15c2f4c"
+  },
+  {
+   "path": "core/examples/01_bell_pair.pal",
+   "bytes": 1578,
+   "sha256": "186a8001301748f53999e38b2677d03a9c13d7ce241d492f375fa8cd640860e8"
+  },
+  {
+   "path": "core/examples/02_ghz3.pal",
+   "bytes": 1908,
+   "sha256": "fb6c145f4736d2ec7aba36ef1afc356254d65e0d207f0b5e79693440ea0f455a"
+  },
+  {
+   "path": "core/examples/03_two_lane_parallel.pal",
+   "bytes": 2134,
+   "sha256": "8b4ec548e931f611d35d59e3d692b97b303144dbf72bcb25f34711e5e7d629fc"
+  },
+  {
+   "path": "core/examples/04_distributed_teleport.pal",
+   "bytes": 1900,
+   "sha256": "1ddebd4b4550d829dc70e79bceebc98fcccf645cd0fe3de3afa16e018a31a466"
+  },
+  {
+   "path": "core/examples/05_measurement_feedback.pal",
+   "bytes": 1796,
+   "sha256": "d83cfd96a535a663d1a2ef44105d729c4390a926a8f0be041c308fdd66c9d7ee"
+  },
+  {
+   "path": "core/examples/06_noise_density.pal",
+   "bytes": 1889,
+   "sha256": "446a2eef8429feb2dc66368672f1cf63843619c7dd2a1ec9f08a4d56f1c5da54"
+  },
+  {
+   "path": "core/examples/README.md",
+   "bytes": 1147,
+   "sha256": "3c9b4a82f75098a993e09c525f44e3e3d8921dc4629165d5dfb98a3307ac26b4"
+  },
+  {
+   "path": "core/pamath/tests/test_bottlerocket_backend.py",
+   "bytes": 9018,
+   "sha256": "76f0e1c1fa42bb578852a974e3482bd868eea79d0d5b460a211a0631908d1beb"
+  },
+  {
+   "path": "core/reference/__init__.py",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "core/reference/pacore/__init__.py",
+   "bytes": 1386,
+   "sha256": "960ffa79484b50651f2921ff508281f835885e86e7508db504ddce09b9260ecc"
+  },
+  {
+   "path": "core/reference/pacore/adapters/__init__.py",
+   "bytes": 3198,
+   "sha256": "c520fc6e834f91f8f47ddf416ea98c1ef6ce1664e43f4abf73250fe287b004f1"
+  },
+  {
+   "path": "core/reference/pacore/adapters/bottlerocket.py",
+   "bytes": 15989,
+   "sha256": "8afbf912f3e0ff4a796473cff31d248fb97a228e30b0990f7789d9ae27f71629"
+  },
+  {
+   "path": "core/reference/pacore/adapters/brlower.py",
+   "bytes": 7526,
+   "sha256": "9c77c9a486af4d96bbec802b3fc9be47cb415ac40d5fb92806f2db3129c1424f"
+  },
+  {
+   "path": "core/reference/pacore/cli.py",
+   "bytes": 56311,
+   "sha256": "6d2df0d872282359aac2be432c70cb376d1af61f2540e32cce970f63a627e03b"
+  },
+  {
+   "path": "core/reference/pacore/commutation.py",
+   "bytes": 23544,
+   "sha256": "89d0138f42305f82ec2dbfb5a83fa565b4a48fe99c6ba8ef10ad57fae7de0f77"
+  },
+  {
+   "path": "core/reference/pacore/conformance.py",
+   "bytes": 138282,
+   "sha256": "9cd313a40ef49751b08c6ff28ee98cd2d605aa725e66ab3e168bf8bfe5f6611f"
+  },
+  {
+   "path": "core/reference/pacore/crdt.py",
+   "bytes": 36167,
+   "sha256": "956f8497e0de723749ecc0e55bd6da71eaa27140c6a8d0206eeb4550e8a2c6d1"
+  },
+  {
+   "path": "core/reference/pacore/erroralgebra.py",
+   "bytes": 28126,
+   "sha256": "be72b62b10643ae1b1a0009feb4b7ba20b1d9a08d63a05581cf009d142635670"
+  },
+  {
+   "path": "core/reference/pacore/fabric.py",
+   "bytes": 169933,
+   "sha256": "107cb0d9eaaa7b50f1f6d2e6059725096ecb16aaaa3c8a37300617e8e4c1b8ba"
+  },
+  {
+   "path": "core/reference/pacore/gapledger.py",
+   "bytes": 27472,
+   "sha256": "e3954c615798b4e4942f8b5609f176d912654c7a179cea4480387163b62ca30a"
+  },
+  {
+   "path": "core/reference/pacore/importers/__init__.py",
+   "bytes": 1442,
+   "sha256": "d34e87c4c74616668cb0103d30d5568bc78d740846b7313ec62de4c41e51e69f"
+  },
+  {
+   "path": "core/reference/pacore/importers/lctl_canonical.py",
+   "bytes": 13523,
+   "sha256": "948678c572d0aa2d6c24a58d4cc79865b872874f979f6c05fab7e0d4560137aa"
+  },
+  {
+   "path": "core/reference/pacore/lang.py",
+   "bytes": 45925,
+   "sha256": "20ed3badc0ca0879461a065d91abdc99575756656e97021d4ea36c78f89a1d16"
+  },
+  {
+   "path": "core/reference/pacore/ledgers.py",
+   "bytes": 59517,
+   "sha256": "f0f559b766b8221ef3927211350c236f8ce32c43b58273a6e0a72741639367fc"
+  },
+  {
+   "path": "core/reference/pacore/planner.py",
+   "bytes": 57090,
+   "sha256": "248d7c8a819a6180cd126b0e2ab9cd3aefbbf6de993306b596815429c893e1cc"
+  },
+  {
+   "path": "core/reference/pacore/protocols.py",
+   "bytes": 53175,
+   "sha256": "1779616c71410b97e1f48d6bfdca2de8b314056af34cccc872fd82e5def4df2b"
+  },
+  {
+   "path": "core/reference/pacore/redesignate.py",
+   "bytes": 15430,
+   "sha256": "c4e0acc74c544f3b44b110afeb1aa05ee97bdbf22e7a5222d6f61713a9b0885f"
+  },
+  {
+   "path": "core/reference/pacore/resilience.py",
+   "bytes": 39999,
+   "sha256": "a004976b606cedec4b8940ff7ea6cd02e812e78b8a90f8cb768a96b00702baf1"
+  },
+  {
+   "path": "core/reference/pacore/ses.py",
+   "bytes": 22069,
+   "sha256": "5c93769d5c808596dbbd981a14f5ead31272509bec592654827531fa639b2b3a"
+  },
+  {
+   "path": "core/reference/pacore/simulator.py",
+   "bytes": 77249,
+   "sha256": "619a7de65eb1696dbf602268c653138c0c293fd677d77b23fde0a1cf95f53030"
+  },
+  {
+   "path": "core/spec/COLUMN_DICTIONARY.md",
+   "bytes": 4066,
+   "sha256": "5909de7536e3b731883bf573061e35623aa07ca16a4e1e27166fa0fb6d78ae96"
+  },
+  {
+   "path": "core/spec/DIAGNOSTIC_CATALOG.md",
+   "bytes": 11793,
+   "sha256": "6747d0a21cb926d3aabe6d9a6a2c2d0f83113ed754270b0b40e619ade15b31ee"
+  },
+  {
+   "path": "core/spec/ERROR_CATALOG.md",
+   "bytes": 6019,
+   "sha256": "455bdfc4ae7688dd65ed375168aa16d0f93747581693037d356bd28d3d7e2900"
+  },
+  {
+   "path": "core/spec/OPERATOR_CATALOG.md",
+   "bytes": 11646,
+   "sha256": "2afa50dbfb935ce2c22b3da796e4aa57289060e05966d70317500dcdfe05a1e1"
+  },
+  {
+   "path": "core/spec/PA_LCTL_BOTTLE_ROCKET_BACKEND.md",
+   "bytes": 8588,
+   "sha256": "94eee58becce7bcde1145544bca2fd33068b2264a97f7068d15e4490f4677b82"
+  },
+  {
+   "path": "core/spec/PA_LCTL_CHANNEL_NOISE_MODEL.md",
+   "bytes": 16036,
+   "sha256": "3b3249fe3292b604ad9f34b8efa414bc6b79d40daf79c49a8455d4b4bc6f7b8d"
+  },
+  {
+   "path": "core/spec/PA_LCTL_CONFORMANCE_SPEC.md",
+   "bytes": 23453,
+   "sha256": "dc760a3bc2daeffcb3cd6f61bbb0bb3937dd26f035072ac13c14b8486283ce59"
+  },
+  {
+   "path": "core/spec/PA_LCTL_CONSISTENCY_SPEC.md",
+   "bytes": 15378,
+   "sha256": "93941c053f0734f867ae33f94cf60f61c680dd8e0731523f8fe42ce7b796872e"
+  },
+  {
+   "path": "core/spec/PA_LCTL_ERROR_MODEL.md",
+   "bytes": 19011,
+   "sha256": "8e0604d71776bb2b2e833035f755f33754d3828c44ee0330d3f1a80eb71f3986"
+  },
+  {
+   "path": "core/spec/PA_LCTL_EXECUTION_PROVENANCE.md",
+   "bytes": 12944,
+   "sha256": "a787966b468285116800e80b1f579719b08f3a532941b9744cd769d49c415e2a"
+  },
+  {
+   "path": "core/spec/PA_LCTL_FABRIC_SPEC.md",
+   "bytes": 27872,
+   "sha256": "23e195affdf8f23987b3889a7afaf49f3936e5d667cb0b77c62890c419fa1100"
+  },
+  {
+   "path": "core/spec/PA_LCTL_FAILURE_RECOVERY_SPEC.md",
+   "bytes": 17832,
+   "sha256": "3a1fe1a48ebe84ce442ff45704655052be7c72008fc3bdbbc7d7334c55a039a3"
+  },
+  {
+   "path": "core/spec/PA_LCTL_GRAMMAR.ebnf",
+   "bytes": 22580,
+   "sha256": "61cbb97eb8f3a4d41d4e5a665c0bf85cee124ff1d0b82af443413dfeb058c6a9"
+  },
+  {
+   "path": "core/spec/PA_LCTL_MEASUREMENT_SEMANTICS.md",
+   "bytes": 15533,
+   "sha256": "2ca384ee5ac8dd83c2828ca2c7a157abefd68f51113143f44f1d166a3a6d1820"
+  },
+  {
+   "path": "core/spec/PA_LCTL_NORMATIVE_SPEC.md",
+   "bytes": 30092,
+   "sha256": "38b2530eaca0b8d1e244ed3fa78a7acd7fc74ade6d9a744b2dba65f726d0a2a6"
+  },
+  {
+   "path": "core/spec/PA_LCTL_OPERATOR_SEMANTICS.md",
+   "bytes": 21105,
+   "sha256": "2c3cc043dd4bf8b20663d5c21a66c94aface80a72909ca2533af110e1707b03c"
+  },
+  {
+   "path": "core/spec/PA_LCTL_OWNERSHIP_MODEL.md",
+   "bytes": 19267,
+   "sha256": "93db50a74d70cd203a980a424e6a036f4e781966d09f1d0fe09bd05d0569e170"
+  },
+  {
+   "path": "core/spec/PA_LCTL_PARTITION_PLACEMENT_SPEC.md",
+   "bytes": 19474,
+   "sha256": "7dd7d2d9137e28f5dcb8578d853bbe839585b8edd6076487dbbdaf4a30724dc5"
+  },
+  {
+   "path": "core/spec/PA_LCTL_PROTOCOL_SPEC.md",
+   "bytes": 22114,
+   "sha256": "7fcc1e9b8c5fc2743a526a23c71e887e68b58e5fc30eaadbd01e3f840b6933cb"
+  },
+  {
+   "path": "core/spec/PA_LCTL_Q1_Q6_ADMISSION.md",
+   "bytes": 13709,
+   "sha256": "b0fce4640b60d70f81742423b5ad06b903e0d53dcb722fd13451d0f12b5dbf12"
+  },
+  {
+   "path": "core/spec/PA_LCTL_QCIR_P2_SPEC.md",
+   "bytes": 13695,
+   "sha256": "2bab99c1a38258ca6c144a97bcb9fc25954414bdf31c8025369f789884d64ad5"
+  },
+  {
+   "path": "core/spec/PA_LCTL_RESOURCE_MODEL.md",
+   "bytes": 15456,
+   "sha256": "9165f6592e51d659efbc2cd1428db929bc4867e365c877066a47117dce607f85"
+  },
+  {
+   "path": "core/spec/PA_LCTL_ROUTING_SPEC.md",
+   "bytes": 15629,
+   "sha256": "c7b96ac1030bdee94c98af3820d10c6ecc924ec2bbc5185e844cad8bf3fd7d1f"
+  },
+  {
+   "path": "core/spec/PA_LCTL_SCHEDULER_SPEC.md",
+   "bytes": 16751,
+   "sha256": "c529e809d17f553d852af238f36237e73a6a5f401157b22518d2da436827f9c7"
+  },
+  {
+   "path": "core/spec/PA_LCTL_SES_SPEC.md",
+   "bytes": 20132,
+   "sha256": "a011c897d1a5cbfa98bcceaa8d15e2ee78d53918ec24edacffde1e46de46d0a2"
+  },
+  {
+   "path": "core/spec/PA_LCTL_TARGET_ADAPTER_SPEC.md",
+   "bytes": 15259,
+   "sha256": "fd462b3d3f275354ca8dea77fd68bb2ae35b2ab4b5171ad63487bf5be1c6bc50"
+  },
+  {
+   "path": "core/spec/PA_LCTL_TUPLE_SCHEMA.md",
+   "bytes": 21160,
+   "sha256": "f461f424f435eb565317293dd19b245db9cdf5b9bb4dc438b92082a45d4960ee"
+  },
+  {
+   "path": "core/spec/PA_LCTL_TYPE_SYSTEM.md",
+   "bytes": 18424,
+   "sha256": "c65e557e0fd2b17513165965b94fa3ca32ed2d43359f2d239f15f38a3d8e3616"
+  },
+  {
+   "path": "core/spec/README_SPEC_INDEX.md",
+   "bytes": 16035,
+   "sha256": "b90be7e62aa3ad1fe041b13fe9ed6775718b89dbccba656d08bbcfbc0a4949a2"
+  },
+  {
+   "path": "core/spec/RESOURCE_CATALOG.md",
+   "bytes": 8186,
+   "sha256": "6cb5575b0a61ee69e09cb61fce324f0e23147a1534d203c12aef01be97cf4f11"
+  },
+  {
+   "path": "core/spec/TYPE_CATALOG.md",
+   "bytes": 11252,
+   "sha256": "29338ee3d311e6aefc8631a72332da2f841127c856ac201b7131f787eff4d2db"
+  },
+  {
+   "path": "corpus/CORPUS_NOTES.md",
+   "bytes": 224,
+   "sha256": "0253f8d7751c28d913a57233a7dc4ba512be8ea61add317e568759c22b98afe2"
+  },
+  {
+   "path": "corpus/DF_Fabric_Translation_Corpus.jsonl.gz",
+   "bytes": 1817,
+   "sha256": "0a4cf71698853a05d1ec7f095344e20312422002e689042059a2ec1cd6ebc4c8"
+  },
+  {
+   "path": "examples/01_bell_pair.pal",
+   "bytes": 1578,
+   "sha256": "186a8001301748f53999e38b2677d03a9c13d7ce241d492f375fa8cd640860e8"
+  },
+  {
+   "path": "examples/02_ghz3.pal",
+   "bytes": 1908,
+   "sha256": "fb6c145f4736d2ec7aba36ef1afc356254d65e0d207f0b5e79693440ea0f455a"
+  },
+  {
+   "path": "examples/03_two_lane_parallel.pal",
+   "bytes": 2134,
+   "sha256": "8b4ec548e931f611d35d59e3d692b97b303144dbf72bcb25f34711e5e7d629fc"
+  },
+  {
+   "path": "examples/04_distributed_teleport.pal",
+   "bytes": 1900,
+   "sha256": "1ddebd4b4550d829dc70e79bceebc98fcccf645cd0fe3de3afa16e018a31a466"
+  },
+  {
+   "path": "examples/05_measurement_feedback.pal",
+   "bytes": 1796,
+   "sha256": "d83cfd96a535a663d1a2ef44105d729c4390a926a8f0be041c308fdd66c9d7ee"
+  },
+  {
+   "path": "examples/06_noise_density.pal",
+   "bytes": 1889,
+   "sha256": "446a2eef8429feb2dc66368672f1cf63843619c7dd2a1ec9f08a4d56f1c5da54"
+  },
+  {
+   "path": "examples/README.md",
+   "bytes": 595,
+   "sha256": "7fede80529add292852db5a65a8fc0817711493a71c2c09fe1ab260acd3c271d"
+  },
+  {
+   "path": "examples/df_long_chain_240.pal",
+   "bytes": 24595,
+   "sha256": "cea29dbd0233fb2218c7eb0575f2189e76a285418dac773765f163950339e47e"
+  },
+  {
+   "path": "fabric/FABRIC.pal",
+   "bytes": 7839,
+   "sha256": "331a8b09c2e7d7c09b4b90f7e37dcf526230a2ad4afa0d617343b113bcc8d901"
+  },
+  {
+   "path": "fabric/FABRIC_SEAL.json",
+   "bytes": 243,
+   "sha256": "68f31981a19de2893dcad82d6bd7227f36f851a17fd3ecedcc872da5184e2c5a"
+  },
+  {
+   "path": "fabric/FEDERATION.json",
+   "bytes": 16617,
+   "sha256": "9619246c778190cf1b6b3699286b0ed919c647272cd8f976549e4f7709065a25"
+  },
+  {
+   "path": "fabric/NODES.json",
+   "bytes": 2752,
+   "sha256": "5ad5b1bd6881974e98ea7372ee5bafeeaa70aa0c54ff1d5649bd427018289b9c"
+  },
+  {
+   "path": "fabric/README.md",
+   "bytes": 703,
+   "sha256": "0073fbb10569bd11fdbbc4792fa6a1e3c0ab20af15512766f366f32380a9011b"
+  },
+  {
+   "path": "fabric/TOPOLOGY.json",
+   "bytes": 4915,
+   "sha256": "21670672f9f948bff4a06eb5bfb8103aa24073e56d435fe990ab49fb5392325c"
+  },
+  {
+   "path": "provenance/DF_PROVENANCE.json",
+   "bytes": 1759,
+   "sha256": "09ba4014914e588aba410b6f4bbe328dfcef1a1dd98ff1cc66347442bbeede78"
+  },
+  {
+   "path": "reports/DF_BLOCKED_REGISTER.md",
+   "bytes": 2114,
+   "sha256": "6783627ea3ffc911eccd716287376c07e4546cc15d5b7f23f7cdde8d7bd1c1e2"
+  },
+  {
+   "path": "reports/DF_CAPABILITY_LEDGER.json",
+   "bytes": 8183,
+   "sha256": "bcc686904fe0a8910868852f68b3fdc591c90a1c92ac4774ed4f4162f6cd6c95"
+  },
+  {
+   "path": "reports/DF_CAPABILITY_LEDGER.md",
+   "bytes": 4212,
+   "sha256": "995e4c78fce09ad96e7a76d0e33bf313fad14cc2cfe84d461b3d798373c1f581"
+  },
+  {
+   "path": "reports/EVIDENCE_INDEX.md",
+   "bytes": 868,
+   "sha256": "1f72f55c599b3661637f3151512fe6d6332689bdda585d3f4953b2cb8be1f3c2"
+  },
+  {
+   "path": "schemas/DF_CAPABILITY_LEDGER.json",
+   "bytes": 1419,
+   "sha256": "928c0a4ff6b5186a1043aca914051421ff6cbb7258e2928392dc79373821050e"
+  },
+  {
+   "path": "schemas/DF_GATE_RESULTS.json",
+   "bytes": 1136,
+   "sha256": "660807d7438e3c7fbdb62a40fe10cd3ffcf96bfdd5bfb51b1e0d9c4c4f82bee8"
+  },
+  {
+   "path": "schemas/DF_NODES.json",
+   "bytes": 628,
+   "sha256": "9dd059102979582c75aa410355446cc3087a02e81f9983d6e177a60c001b4734"
+  },
+  {
+   "path": "schemas/DF_NODE_DESCRIPTOR.json",
+   "bytes": 1885,
+   "sha256": "2b5eb3a8ff750b09de3bbbb814d69af5b8c9ef29da685fe3766b1678e51a5765"
+  },
+  {
+   "path": "schemas/DF_PACKAGE_MANIFEST.json",
+   "bytes": 2160,
+   "sha256": "560e663e9ab27424c1a8f28fb6e25d7ae7ef7f6ee97d10db52958b330c749f13"
+  },
+  {
+   "path": "schemas/DF_PROVENANCE.json",
+   "bytes": 880,
+   "sha256": "2320ce0ace5f0d2cd88b58e255516924aa322298caaf72d15ab44f700567b579"
+  },
+  {
+   "path": "schemas/DF_SOURCE_AUTHORITY.json",
+   "bytes": 639,
+   "sha256": "c6ef2cbece0d6ad988c5a173f97275438391ab0d50cee831dbcdd7088c299e59"
+  },
+  {
+   "path": "schemas/DF_TRANSLATION_CORPUS_RECORD.json",
+   "bytes": 2011,
+   "sha256": "d6c2a9333f75fb83acddd89e89c3273845f0ef26b4e8931037e254ea648b1f76"
+  },
+  {
+   "path": "schemas/README.md",
+   "bytes": 415,
+   "sha256": "8e05faa9ece2bf7e6565d62c6a8ca81243f158e2d9629d983745dbb204ea18d3"
+  },
+  {
+   "path": "spec/DF_FABRIC_SPEC.md",
+   "bytes": 7501,
+   "sha256": "0d727c9a6e9fbc946242c9346b4321740fa541c5a2a9801e00bc1105c814321a"
+  },
+  {
+   "path": "spec/DF_LANGUAGE_MAP.md",
+   "bytes": 6194,
+   "sha256": "746fb91ffe91336f3dbccc940cdaa247cdde471f4a7882cc4118d4e01880b400"
+  },
+  {
+   "path": "tools/README.md",
+   "bytes": 348,
+   "sha256": "46f7b7d973b6a4b7262d3d559a17a51c3931e040b1a34fa5adeb26b5dfb091bb"
+  },
+  {
+   "path": "tools/mssl_to_lctlc.py",
+   "bytes": 18488,
+   "sha256": "091571735ce57d1c54da29cb9ea56726413cf157dba52776a72ddf87e5d5c739"
+  }
+ ],
+ "gates_measured_here": {
+  "detail": "conformance/DF_GATE_RESULTS.json",
+  "failed": 0,
+  "passed": 14,
+  "run": 16,
+  "skipped": 2,
+  "verdict": "PASS",
+  "wall_seconds": 30.947
+ },
+ "inventory_exclusion_reason": "Python bytecode caches, the VM build directory (.build), fabric run outputs (_runs) and VERIFY scratch space (_scratch) are machine-specific artefacts, not release content. MANIFEST.json and SHA256SUMS.txt are excluded from their own inventory because they are derived from it.",
+ "inventory_exclusions": [
+  "__pycache__",
+  "*.pyc",
+  ".build",
+  "_runs",
+  "_scratch",
+  ".conformance.json",
+  ".DS_Store",
+  "Thumbs.db"
+ ],
+ "language": "PA-LCTL",
+ "nodes": [
+  {
+   "container": "DF_Small",
+   "manifest_sha256": "c75d67beebc3daae9f701a3eef08537cfe56aee8bd8bc5b70475b94f0f07127a",
+   "node_id": "N_SMALL",
+   "payload_tree_sha256": "1cf22c38121bcd3b6d56944426ca137129a0f7bfeac5803d38a1bd2b087adc3a",
+   "relative_path": "../DF_Small",
+   "source_zip_sha256": "3fd95ec274d475d759d60832b413fbff9e3a8db5003da7e34a3c37d5b3b79fab",
+   "sums_sha256": "2d5a150de8398bfd5308bb9e78048643038adaee8faa88d202e7ab757d690211",
+   "vm_package_dir": "BOTTLE_ROCKET~22cff1",
+   "zip_sha256": "d64085ac90f44b24196b0d0ed1b2859bb974723f8644a7258d1347550b9a5e07"
+  },
+  {
+   "container": "DF_Medium",
+   "manifest_sha256": "979a6904755f2c7512718f7677590aa5558175d1cd336c3a58edf8d4b5452cef",
+   "node_id": "N_MEDIUM",
+   "payload_tree_sha256": "887f41e99771bd09a9e539959d375fdc3f018c8a345e807e590118789a7ff0ff",
+   "relative_path": "../DF_Medium",
+   "source_zip_sha256": "fcc7ec8e027d187fa00ab7bc7bb9e69a98f35c362931bc6a6b636541ce9f9c1a",
+   "sums_sha256": "43913d1896725514554b7e38d66b1183b2fc7811acd00d445dc1cf87b4d68ec2",
+   "vm_package_dir": "BOTTLE_ROCKET~f99d29",
+   "zip_sha256": "7c57c6ce49f7ff4c492cc53c3177778d04adfa96f3a96525c57c3c9f4ef2cda4"
+  },
+  {
+   "container": "DF_Large",
+   "manifest_sha256": "76606fbe78236f8fa0d9bb8a8b1735642237ce78b5334bdbccce764ea19f251b",
+   "node_id": "N_LARGE",
+   "payload_tree_sha256": "e3f53aa6551c9dd58277d5d57f769992fb244690de94f264f0f914985a279f46",
+   "relative_path": "../DF_Large",
+   "source_zip_sha256": "94b612d849d9990906e8090ae6576cf187a2154349acd2c44a821b43a4da7574",
+   "sums_sha256": "772fa1c64c2dc6528e83f8dcba8e1d2bc81f0ad2d795ee5d2dacf96e6e93002d",
+   "vm_package_dir": "BOTTLE_ROCKET_4.7.0_COLUMNED_LCTL_VIRTUAL_DEVICE_IO_SERVICE_ARCHITECTURE_61K",
+   "zip_sha256": "7acac542729a118c58e02ad85918391a02d50f09aec04a1c07a9aa2e401e1ab9"
+  },
+  {
+   "container": "DF_Xtra_Large",
+   "manifest_sha256": "59f9a09fd2817346754fc241c955147b9dbee3e71590a98d2984335749830fd3",
+   "node_id": "N_XLARGE",
+   "payload_tree_sha256": "0d94a14e9b2d14c46f324d0ad22f6b559542ec52b667d319cbe940171d0aad8e",
+   "relative_path": "../DF_Xtra_Large",
+   "source_zip_sha256": "cea7cb3704c24e89cc95470b721faaf38aa54ac597530a50e5a9ee0700e8d4ca",
+   "sums_sha256": "eff3fbcbe067ac4c2b7fbf74e89b1a1225f870f928767e4e36105f06858a1e25",
+   "vm_package_dir": "QUORUM_LCTL_MSSL_2.1.0",
+   "zip_sha256": "c0432c148083baf01cc8dbf159a5f742cf1f9b9d4780f89db5a0a8870fec9a83"
+  }
+ ],
+ "notes": [
+  "holds no VM; federates the four node containers beside it",
+  "VEC1 v0.6.0 refreshes the N_XLARGE checksum/manifest/payload pins after Windows-safe evidence filename canonicalization; node execution semantics are unchanged."
+ ],
+ "package_kind": "fabric",
+ "package_name": "DF_Fabric",
+ "physical_execution": {
+  "BACKEND": "none",
+  "NETWORK": "deny",
+  "PHYSICAL_DISTRIBUTED_QPU_EXECUTION": "BLOCKED_EXTERNAL_AUTHORITY",
+  "PHYSICAL_PARALLEL_QPU_EXECUTION": "BLOCKED_EXTERNAL_AUTHORITY"
+ },
+ "schema": "DF/PACKAGE_MANIFEST/1",
+ "source_corpora": {
+  "detail": "authority/DF_SOURCE_AUTHORITY.json",
+  "packages": 23,
+  "pacore_tree_sha256": "046a9930c61b1d5a8a98de87b65feb933f8c5979351289953ea72dead5e304a0",
+  "root": "Desktop/PA21.2"
+ },
+ "total_bytes": 1927472
+}

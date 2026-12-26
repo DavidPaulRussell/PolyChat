@@ -1,0 +1,15 @@
+# VEC1 runtime state written by photon_overlay.py at runtime
+/photon/VEC1/runtime_state/
+
+# Local smoke-test output
+/smoke/
+
+# Local release bundle (regenerate with the packaging steps in README_OVERLAY.md)
+/polychat_studio_photon_overlay.zip
+
+# Python / OS caches
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+Thumbs.db

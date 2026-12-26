@@ -1,0 +1,35 @@
+{
+ "audit_report": "VEC1/docs/AUDIT_UPGRADE_REPORT_v0.6.2.md",
+ "build_status": "BUILD_STATUS.json",
+ "changelog": "VEC1/CHANGELOG.md",
+ "checksum_file": "PACKAGE_SHA256SUMS.txt",
+ "checksum_file_sha256": "ae2ce10f8d7aa30164d49746d4b141e31f6826130ccfa69fd021890cf1e247e7",
+ "claim": "Reference implementation release manifest. Dynamic runtime state is intentionally excluded from the static checksum inventory; in-package hashes are integrity evidence, not an external authenticity signature.",
+ "dynamic_exclusions": [
+  "VEC1/runtime_state/**",
+  "**/_runs/**",
+  "**/_scratch/**",
+  "**/__pycache__/**",
+  "**/.build/**",
+  "*.pyc",
+  "PACKAGE_SHA256SUMS.txt",
+  "RELEASE_MANIFEST.json"
+ ],
+ "entrypoints": {
+  "fabric_diagnostic_windows": "FABRIC_DIAGNOSTIC.cmd",
+  "posix": "START_VEC1.sh",
+  "powershell": "START_VEC1.ps1",
+  "powershell_preflight": "WINDOWS_CHECK.ps1",
+  "verify_posix": "VERIFY_VEC1.sh",
+  "verify_powershell": "VERIFY_VEC1.ps1",
+  "verify_windows": "VERIFY_VEC1.cmd",
+  "windows": "START_VEC1.cmd",
+  "windows_preflight": "WINDOWS_CHECK.cmd"
+ },
+ "evidence": "VEC1/evidence",
+ "product": "VEC1 Electron Substitute",
+ "schema": "VEC1/RELEASE_MANIFEST/1",
+ "static_bytes": 39543269,
+ "static_file_count": 7377,
+ "version": "0.6.2"
+}
